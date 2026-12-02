@@ -1,0 +1,20 @@
+{
+    "todo-tree.general.debug": true,
+    "todo-tree.general.showActivityBarBadge": true,
+    "todo-tree.general.showIconsInsteadOfTagsInStatusBar": true,
+    "search.useGlobalIgnoreFiles": true,
+    "cSpell.words": [
+        "Dashcam",
+        "mobioos",
+        "العقارية",
+        "اليوسف",
+        "مدير",
+        "مكتب"
+    ],
+    "robotcode.disableExtension": true,
+    "markdownlint.config": {
+        "MD003": { "style": "atx_closed" },
+        "MD007": { "indent": 4 },
+        "no-hard-tabs": false
+    }
+}
